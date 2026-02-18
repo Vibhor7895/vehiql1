@@ -2,7 +2,6 @@
 
 A modern, full-stack car marketplace platform powered by AI that enables users to search, browse, save, and book test drives for cars. The platform features advanced AI-powered image search using Google Gemini, comprehensive admin dashboard, and real-time dealership management.
 
-![Vehiql](https://github.com/user-attachments/assets/dee04576-f30e-4ab8-af7d-f4633621379c)
 
 ## 📋 Table of Contents
 
